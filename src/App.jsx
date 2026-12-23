@@ -172,7 +172,7 @@ export default function App() {
 
             <h1 className="text-5xl font-black leading-tight text-white md:text-7xl">
               Hello, I'm
-              <span className="block text-accent">Your Name.</span>
+              <span className="block text-accent">Abigail J. Roxas.</span>
             </h1>
 
             <h2 className="mt-5 text-xl font-medium text-slate-300">
