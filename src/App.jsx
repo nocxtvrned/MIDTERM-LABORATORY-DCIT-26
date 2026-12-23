@@ -558,4 +558,5 @@ export default function App() {
       {/* FOOTER */}
       <footer className="border-t border-white/10 px-6 py-8 text-center">
         <p className="text-sm text-slate-500">
-          © {new Date().getFullYear()} Abigail Roxas. All right
+          © {new Date().getFullYear()} Abigail Roxas. All right</p>
+ 
