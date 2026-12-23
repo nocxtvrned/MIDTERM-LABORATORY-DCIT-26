@@ -554,6 +554,27 @@ export default function App() {
           </div>
         </section>
       </main>
-    </div> 
-    
- 
+
+      {/* FOOTER */}
+      <footer className="border-t border-white/10 px-6 py-8 text-center">
+        <p className="text-sm text-slate-500">
+          © {new Date().getFullYear()} Abigail Roxas. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  );
+}
+
+function SectionHeading({ eyebrow, title, description }) {
+  return (
+    <div className="mb-12">
+      <p className="mb-3 text-sm font-bold uppercase tracking-[0.25em] text-accent">
+        {eyebrow}
+      </p>
+      <h2 className="text-4xl font-black text-white md:text-5xl">{title}</h2>
+      {description && (
+        <p className="mt-5 max-w-2xl leading-8 text-slate-400">{description}</p>
+      )}
+    </div>
+  );
+}
